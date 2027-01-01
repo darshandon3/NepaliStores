@@ -1,80 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Churra</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NepaliStores | Coming soon</title>
+  <meta name="description" content="NepaliStores is coming soon. Until then, visit darshandon.com.">
+  <link rel="canonical" href="https://www.nepalistores.com/">
+  <meta property="og:title" content="NepaliStores is coming soon">
+  <meta property="og:description" content="Until then, visit darshandon.com.">
+  <meta property="og:url" content="https://www.nepalistores.com/">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face { font-family: "Manrope"; src: url("fonts/manrope.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+    /* Holds only the letters in the Nepali line below. Other Nepali text uses the visitor's own font. */
+    @font-face { font-family: "Mukta"; src: url("fonts/mukta-nepali.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+
+    * { box-sizing: border-box; margin: 0; }
+    html { height: 100%; background: #000; -webkit-text-size-adjust: 100%; }
+    body {
+      color-scheme: dark;
+      min-height: 100%; display: flex; flex-direction: column;
+      background: #000; color: #fff;
+      font: 400 18px/28px "Manrope", system-ui, sans-serif;
+    }
+    main {
+      flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+      width: min(1120px, 100% - 40px); margin-inline: auto; padding-block: 64px;
+    }
+    h1 { font-size: clamp(40px, 8vw, 88px); line-height: 1.05; font-weight: 600; letter-spacing: -0.04em; text-wrap: balance; }
+    .nepali { margin-top: 20px; font: 600 clamp(24px, 3.4vw, 36px)/1.5 "Mukta", "Noto Sans Devanagari", sans-serif; color: #ff5c35; }
+    .lead { margin: 12px 0 32px; color: #9b9b9b; }
+    .button {
+      padding: 12px 24px; border-radius: 999px;
+      background: #ff5c35; color: #000; font-weight: 600; text-decoration: none;
+    }
+    .button:hover { background: #fff; }
+    .button:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+    /* Woven band, after Nepali Dhaka cloth */
+    .weave { flex: none; height: 200px; background: url("weave.svg") center top / 160px 200px repeat-x; }
+    @media (max-width: 600px) { .weave { height: 160px; background-size: 128px 160px; } }
+    @media (max-height: 480px) { main { padding-block: 32px; } .weave { height: 80px; background-size: 64px 80px; } }
+  </style>
 </head>
 <body>
-    <header>
-        <div class="logo">Churra</div>
-        <nav>
-            <ul>
-                <li><a href="#">Women</a></li>
-                <li><a href="#">Clothing</a></li>
-                <li><a href="#">Tops</a></li>
-                <li><a href="#">Outerwear</a></li>
-                <li><a href="#">Sweaters</a></li>
-                <li><a href="#">Jeans</a></li>
-            </ul>
-            <div class="search-cart">
-                <input type="text" placeholder="Search...">
-                <div class="cart-icon">🛒</div>
-            </div>
-        </nav>
-    </header>
-    <main>
-        <section class="banner">
-            <img src="banner.jpg" alt="Banner Image">
-        </section>
-        <section class="products">
-            <div class="product">
-                <img src="/Saree/Saree 1.png" alt="Saree 1">
-                <h3>Saree 1</h3>
-                <p>$50.00</p>
-            </div>
-            <div class="product">
-                <img src="/Saree/Saree 2.png" alt="Saree 2">
-                <h3>Saree 2</h3>
-                <p>$60.00</p>
-            </div>
-            <div class="product">
-                <img src="/Saree/Saree 3.png" alt="Saree 3">
-                <h3>Saree 3</h3>
-                <p>$70.00</p>
-            </div>
-            <div class="product">
-                <img src="/Saree/Saree 4.png" alt="Saree 4">
-                <h3>Saree 4</h3>
-                <p>$80.00</p>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <div class="footer-section">
-            <h4>About</h4>
-            <ul>
-                <li><a href="#">Our Story</a></li>
-                <li><a href="#">Careers</a></li>
-                <li><a href="#">Sustainability</a></li>
-            </ul>
-        </div>
-        <div class="footer-section">
-            <h4>Customer Service</h4>
-            <ul>
-                <li><a href="#">Contact Us</a></li>
-                <li><a href="#">Returns</a></li>
-                <li><a href="#">Shipping</a></li>
-            </ul>
-        </div>
-        <div class="footer-section">
-            <h4>Follow Us</h4>
-            <div class="social-icons">
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-            </div>
-        </div>
-    </footer>
+  <main>
+    <h1>NepaliStores is coming soon</h1>
+    <p class="nepali" lang="ne">छिट्टै आउँदैछ</p>
+    <p class="lead">Something new is on the way. Until then, come see my other work.</p>
+    <a class="button" href="https://darshandon.com">Visit darshandon.com</a>
+  </main>
+  <div class="weave" aria-hidden="true"></div>
 </body>
 </html>
